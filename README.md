@@ -13,7 +13,7 @@ QuanLyDiem_Python/
 ├── data/
 │   └── sinhvien.csv
 ├── src/
-│   └── main.py
+│   └── main.pySinh
 ├── tests/
 │   └── test_main.py
 ├── result/
@@ -51,6 +51,6 @@ python3 -m unittest discover -s tests -v
 - Yếu: dưới 5,0.
 
 ## 7. Thông tin tác giả
-- Họ tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Lớp: [Điền lớp]
+- Họ tên: Doãn Công 
+- Mã sinh viên: 2400652
+- Lớp: K4828-CNTT1
