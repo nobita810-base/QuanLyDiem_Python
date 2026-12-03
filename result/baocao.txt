@@ -1,0 +1,14 @@
+BAO CAO QUAN LY DIEM HOC TAP
+========================================================================
+Ma SV      Ho ten                 Python     CSDL   Trung binh     Xep loai
+------------------------------------------------------------------------
+SV01       Nguyen An                 8.0      7.5         7.75          Khá
+SV02       Tran Binh                 9.0      9.5         9.25         Giỏi
+SV03       Le Chi                    6.5      7.0         6.75          Khá
+SV04       Pham Dung                 5.0      4.5         4.75          Yếu
+SV05       Hoang Giang               7.5      8.0         7.75          Khá
+------------------------------------------------------------------------
+Tong so sinh vien: 5
+Diem trung binh cao nhat: 9.25
+Sinh vien dat ket qua cao nhat:
+- SV02 - Tran Binh
